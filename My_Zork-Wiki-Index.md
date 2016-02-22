@@ -4,3 +4,5 @@ Welcome to the My_Zork wiki! My_Zork is an upcoming game made by me that involve
 Index:
 
 [BACKGROUND STORY](BACKGROUND STORY)
+
+[GAME MAP](GAME MAP)
