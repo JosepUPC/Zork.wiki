@@ -12,4 +12,4 @@
 10. Minotaur’s room
 
 
-![](<img src="/JosepUPC/Zork/blob/master/map.jpg?raw=true" alt="map.jpg">)
+![](https://github.com/JosepUPC/Zork/blob/master/map.jpg)
