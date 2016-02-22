@@ -1,9 +1,9 @@
-● Mirror
-● Lantern
-● Shiny emerald
-● Sword
-● Shield
-● Piece of rod
-● Rod of aftermath
-● Store room key
-● Greek room key
+* Mirror
+* Lantern
+* Shiny emerald
+* Sword
+* Shield
+* Piece of rod
+* Rod of aftermath
+* Store room key
+* Greek room key
